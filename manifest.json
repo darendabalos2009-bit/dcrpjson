@@ -1,0 +1,50 @@
+{
+ "version": "1.2.14",
+ "files": [
+  {
+   "path": "package.json",
+   "size": 234,
+   "sha256": "f876a72aef3bb1343e3c6ec6e3b7f4c35a4b791d7fb490791a74e69346eb0d08"
+  },
+  {
+   "path": "src/check-preload.js",
+   "size": 453,
+   "sha256": "932135962aeedc97f80d77bf67d79a4590ff7205cca0c2fb7d03be33a711d8ac"
+  },
+  {
+   "path": "src/config.json",
+   "size": 624,
+   "sha256": "144031d22ef2f8e95311d18e5e5ba567b6d8f4c71e24bf3c9c94c71fc449df24"
+  },
+  {
+   "path": "src/index.html",
+   "size": 33445,
+   "sha256": "f6686bb52a27312ab6176beb904c3b9d954af67ef8316eb93366aed6b257e33d"
+  },
+  {
+   "path": "src/main.js",
+   "size": 101340,
+   "sha256": "297507d7cea51117b8b5f8678c68f8c5e3d4298bc2ce00263da60ceb2246ae57"
+  },
+  {
+   "path": "src/preload.js",
+   "size": 1610,
+   "sha256": "a24fcedd18f4c1f53d6f9aef83785eb1f266d27cc1ae14c2a3d24a9f18b2032f"
+  },
+  {
+   "path": "src/renderer.js",
+   "size": 21222,
+   "sha256": "915cafeba861653d43f5695df4cb1b98a646c4f76a210de7d28c8c98cf935bdf"
+  },
+  {
+   "path": "assets/fla-helper.exe",
+   "size": 15872,
+   "sha256": "df2a8261d5303049e23cbda0eae4a7e16f3bbd2246381b23d7f1cb8652481a1d"
+  },
+  {
+   "path": "assets/logo.png",
+   "size": 97598,
+   "sha256": "1ad021935cb256975343f49394dca60d3fa3b9b624eaa39f72cdcf0ead21bbb1"
+  }
+ ]
+}
