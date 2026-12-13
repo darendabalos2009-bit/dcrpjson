@@ -12,9 +12,9 @@
    "sha256": "932135962aeedc97f80d77bf67d79a4590ff7205cca0c2fb7d03be33a711d8ac"
   },
   {
-   "path": "src/config.json",
-   "size": 624,
-   "sha256": "144031d22ef2f8e95311d18e5e5ba567b6d8f4c71e24bf3c9c94c71fc449df24"
+   "path":  "src/config.json",
+   "size":  697,
+   "sha256":  "c76a5ee11436f225ac24d03d906c2585e5dcbe16fd253670c90f5a0263446c55"
   },
   {
    "path": "src/index.html",
@@ -22,9 +22,9 @@
    "sha256": "f6686bb52a27312ab6176beb904c3b9d954af67ef8316eb93366aed6b257e33d"
   },
   {
-   "path": "src/main.js",
-   "size": 101340,
-   "sha256": "297507d7cea51117b8b5f8678c68f8c5e3d4298bc2ce00263da60ceb2246ae57"
+   "path":  "src/main.js",
+    "size":  101281,
+    "sha256":  "4123077e65cce38471e057464ac462fdbedd9f06a860c372ec690f00d0e9892a"
   },
   {
    "path": "src/preload.js",
